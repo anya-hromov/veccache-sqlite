@@ -1,0 +1,14 @@
+[project]
+name = "veccache-sqlite"
+version = "0.1.0"
+description = "SQLite cache for text-to-vector responses keyed by content hash"
+authors = [{ name = "Owen Mercer" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+veccache = "veccache:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["veccache"]
